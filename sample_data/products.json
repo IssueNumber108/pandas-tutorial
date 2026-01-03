@@ -1,0 +1,652 @@
+[
+  {
+    "product_id": "P001",
+    "name": "Phone",
+    "category": "Peripherals",
+    "price": 1388.22,
+    "stock": 91,
+    "supplier": "Supplier C",
+    "rating": 4.8,
+    "specifications": {
+      "weight": "0.46 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P002",
+    "name": "Tablet",
+    "category": "Peripherals",
+    "price": 825.95,
+    "stock": 221,
+    "supplier": "Supplier A",
+    "rating": 3.1,
+    "specifications": {
+      "weight": "0.91 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P003",
+    "name": "Mouse",
+    "category": "Peripherals",
+    "price": 1507.15,
+    "stock": 241,
+    "supplier": "Supplier B",
+    "rating": 4.1,
+    "specifications": {
+      "weight": "1.63 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P004",
+    "name": "Webcam",
+    "category": "Accessories",
+    "price": 1836.34,
+    "stock": 364,
+    "supplier": "Supplier A",
+    "rating": 5.0,
+    "specifications": {
+      "weight": "2.24 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P005",
+    "name": "Keyboard",
+    "category": "Peripherals",
+    "price": 273.82,
+    "stock": 319,
+    "supplier": "Supplier C",
+    "rating": 3.5,
+    "specifications": {
+      "weight": "2.81 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P006",
+    "name": "Tablet",
+    "category": "Accessories",
+    "price": 1016.26,
+    "stock": 468,
+    "supplier": "Supplier A",
+    "rating": 3.6,
+    "specifications": {
+      "weight": "2.00 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P007",
+    "name": "Headphones",
+    "category": "Accessories",
+    "price": 1642.73,
+    "stock": 78,
+    "supplier": "Supplier B",
+    "rating": 4.0,
+    "specifications": {
+      "weight": "1.02 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P008",
+    "name": "Monitor",
+    "category": "Electronics",
+    "price": 1166.13,
+    "stock": 353,
+    "supplier": "Supplier B",
+    "rating": 3.8,
+    "specifications": {
+      "weight": "1.92 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P009",
+    "name": "Keyboard",
+    "category": "Electronics",
+    "price": 1225.94,
+    "stock": 308,
+    "supplier": "Supplier C",
+    "rating": 3.9,
+    "specifications": {
+      "weight": "0.86 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P010",
+    "name": "Keyboard",
+    "category": "Peripherals",
+    "price": 1617.4,
+    "stock": 121,
+    "supplier": "Supplier C",
+    "rating": 3.2,
+    "specifications": {
+      "weight": "2.89 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P011",
+    "name": "Tablet",
+    "category": "Accessories",
+    "price": 428.95,
+    "stock": 489,
+    "supplier": "Supplier A",
+    "rating": 3.5,
+    "specifications": {
+      "weight": "1.29 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P012",
+    "name": "Monitor",
+    "category": "Accessories",
+    "price": 961.22,
+    "stock": 322,
+    "supplier": "Supplier C",
+    "rating": 3.4,
+    "specifications": {
+      "weight": "0.52 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P013",
+    "name": "Charger",
+    "category": "Peripherals",
+    "price": 234.98,
+    "stock": 145,
+    "supplier": "Supplier B",
+    "rating": 4.5,
+    "specifications": {
+      "weight": "2.45 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P014",
+    "name": "Speaker",
+    "category": "Electronics",
+    "price": 456.87,
+    "stock": 270,
+    "supplier": "Supplier B",
+    "rating": 4.9,
+    "specifications": {
+      "weight": "1.17 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P015",
+    "name": "Speaker",
+    "category": "Accessories",
+    "price": 174.65,
+    "stock": 176,
+    "supplier": "Supplier A",
+    "rating": 3.6,
+    "specifications": {
+      "weight": "1.52 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P016",
+    "name": "Speaker",
+    "category": "Peripherals",
+    "price": 772.5,
+    "stock": 249,
+    "supplier": "Supplier C",
+    "rating": 3.9,
+    "specifications": {
+      "weight": "0.60 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P017",
+    "name": "Tablet",
+    "category": "Accessories",
+    "price": 303.43,
+    "stock": 355,
+    "supplier": "Supplier C",
+    "rating": 4.1,
+    "specifications": {
+      "weight": "2.17 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P018",
+    "name": "Phone",
+    "category": "Peripherals",
+    "price": 496.98,
+    "stock": 394,
+    "supplier": "Supplier A",
+    "rating": 4.9,
+    "specifications": {
+      "weight": "0.84 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P019",
+    "name": "Phone",
+    "category": "Accessories",
+    "price": 228.94,
+    "stock": 45,
+    "supplier": "Supplier B",
+    "rating": 4.1,
+    "specifications": {
+      "weight": "0.31 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P020",
+    "name": "Charger",
+    "category": "Electronics",
+    "price": 1776.34,
+    "stock": 155,
+    "supplier": "Supplier A",
+    "rating": 4.2,
+    "specifications": {
+      "weight": "2.62 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P021",
+    "name": "Phone",
+    "category": "Peripherals",
+    "price": 1936.54,
+    "stock": 205,
+    "supplier": "Supplier C",
+    "rating": 4.2,
+    "specifications": {
+      "weight": "2.12 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P022",
+    "name": "Webcam",
+    "category": "Accessories",
+    "price": 1340.41,
+    "stock": 446,
+    "supplier": "Supplier C",
+    "rating": 3.3,
+    "specifications": {
+      "weight": "2.46 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P023",
+    "name": "Phone",
+    "category": "Electronics",
+    "price": 1668.09,
+    "stock": 365,
+    "supplier": "Supplier B",
+    "rating": 4.3,
+    "specifications": {
+      "weight": "1.25 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P024",
+    "name": "Monitor",
+    "category": "Peripherals",
+    "price": 1966.21,
+    "stock": 20,
+    "supplier": "Supplier A",
+    "rating": 4.6,
+    "specifications": {
+      "weight": "1.04 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P025",
+    "name": "Webcam",
+    "category": "Accessories",
+    "price": 10.8,
+    "stock": 55,
+    "supplier": "Supplier C",
+    "rating": 3.2,
+    "specifications": {
+      "weight": "0.66 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P026",
+    "name": "Monitor",
+    "category": "Accessories",
+    "price": 896.82,
+    "stock": 377,
+    "supplier": "Supplier A",
+    "rating": 3.3,
+    "specifications": {
+      "weight": "0.46 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P027",
+    "name": "Charger",
+    "category": "Accessories",
+    "price": 1751.27,
+    "stock": 413,
+    "supplier": "Supplier A",
+    "rating": 3.2,
+    "specifications": {
+      "weight": "2.30 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P028",
+    "name": "Laptop",
+    "category": "Accessories",
+    "price": 110.41,
+    "stock": 460,
+    "supplier": "Supplier C",
+    "rating": 4.8,
+    "specifications": {
+      "weight": "1.63 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P029",
+    "name": "Phone",
+    "category": "Electronics",
+    "price": 1856.07,
+    "stock": 432,
+    "supplier": "Supplier C",
+    "rating": 4.1,
+    "specifications": {
+      "weight": "1.09 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P030",
+    "name": "Phone",
+    "category": "Electronics",
+    "price": 990.63,
+    "stock": 159,
+    "supplier": "Supplier B",
+    "rating": 5.0,
+    "specifications": {
+      "weight": "0.56 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P031",
+    "name": "Mouse",
+    "category": "Accessories",
+    "price": 1605.22,
+    "stock": 144,
+    "supplier": "Supplier B",
+    "rating": 3.5,
+    "specifications": {
+      "weight": "2.67 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P032",
+    "name": "Keyboard",
+    "category": "Peripherals",
+    "price": 602.17,
+    "stock": 451,
+    "supplier": "Supplier A",
+    "rating": 3.1,
+    "specifications": {
+      "weight": "2.90 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P033",
+    "name": "Laptop",
+    "category": "Peripherals",
+    "price": 731.54,
+    "stock": 229,
+    "supplier": "Supplier A",
+    "rating": 4.9,
+    "specifications": {
+      "weight": "1.86 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P034",
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 499.54,
+    "stock": 400,
+    "supplier": "Supplier B",
+    "rating": 4.0,
+    "specifications": {
+      "weight": "2.14 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P035",
+    "name": "Keyboard",
+    "category": "Peripherals",
+    "price": 1488.23,
+    "stock": 60,
+    "supplier": "Supplier B",
+    "rating": 3.5,
+    "specifications": {
+      "weight": "0.38 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P036",
+    "name": "Phone",
+    "category": "Peripherals",
+    "price": 1884.95,
+    "stock": 180,
+    "supplier": "Supplier A",
+    "rating": 3.7,
+    "specifications": {
+      "weight": "0.78 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P037",
+    "name": "Monitor",
+    "category": "Peripherals",
+    "price": 398.16,
+    "stock": 472,
+    "supplier": "Supplier C",
+    "rating": 3.3,
+    "specifications": {
+      "weight": "1.58 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P038",
+    "name": "Webcam",
+    "category": "Peripherals",
+    "price": 983.75,
+    "stock": 492,
+    "supplier": "Supplier C",
+    "rating": 3.5,
+    "specifications": {
+      "weight": "1.42 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P039",
+    "name": "Headphones",
+    "category": "Peripherals",
+    "price": 1556.89,
+    "stock": 282,
+    "supplier": "Supplier A",
+    "rating": 4.3,
+    "specifications": {
+      "weight": "0.14 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P040",
+    "name": "Charger",
+    "category": "Electronics",
+    "price": 1523.32,
+    "stock": 121,
+    "supplier": "Supplier A",
+    "rating": 4.9,
+    "specifications": {
+      "weight": "0.67 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P041",
+    "name": "Tablet",
+    "category": "Electronics",
+    "price": 1312.99,
+    "stock": 426,
+    "supplier": "Supplier A",
+    "rating": 3.4,
+    "specifications": {
+      "weight": "2.22 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P042",
+    "name": "Phone",
+    "category": "Electronics",
+    "price": 1034.19,
+    "stock": 463,
+    "supplier": "Supplier C",
+    "rating": 4.3,
+    "specifications": {
+      "weight": "1.94 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P043",
+    "name": "Charger",
+    "category": "Electronics",
+    "price": 250.71,
+    "stock": 486,
+    "supplier": "Supplier C",
+    "rating": 3.7,
+    "specifications": {
+      "weight": "0.83 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P044",
+    "name": "Phone",
+    "category": "Peripherals",
+    "price": 867.66,
+    "stock": 103,
+    "supplier": "Supplier B",
+    "rating": 5.0,
+    "specifications": {
+      "weight": "1.73 kg",
+      "warranty": "2 years"
+    }
+  },
+  {
+    "product_id": "P045",
+    "name": "Mouse",
+    "category": "Peripherals",
+    "price": 572.94,
+    "stock": 461,
+    "supplier": "Supplier C",
+    "rating": 3.6,
+    "specifications": {
+      "weight": "1.33 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P046",
+    "name": "Headphones",
+    "category": "Peripherals",
+    "price": 1627.1,
+    "stock": 336,
+    "supplier": "Supplier C",
+    "rating": 3.0,
+    "specifications": {
+      "weight": "2.10 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P047",
+    "name": "Mouse",
+    "category": "Electronics",
+    "price": 1384.32,
+    "stock": 22,
+    "supplier": "Supplier B",
+    "rating": 3.8,
+    "specifications": {
+      "weight": "1.15 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P048",
+    "name": "Monitor",
+    "category": "Peripherals",
+    "price": 1941.63,
+    "stock": 182,
+    "supplier": "Supplier A",
+    "rating": 4.2,
+    "specifications": {
+      "weight": "1.33 kg",
+      "warranty": "3 years"
+    }
+  },
+  {
+    "product_id": "P049",
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 616.63,
+    "stock": 51,
+    "supplier": "Supplier B",
+    "rating": 4.7,
+    "specifications": {
+      "weight": "0.97 kg",
+      "warranty": "1 years"
+    }
+  },
+  {
+    "product_id": "P050",
+    "name": "Charger",
+    "category": "Peripherals",
+    "price": 1383.25,
+    "stock": 27,
+    "supplier": "Supplier A",
+    "rating": 3.3,
+    "specifications": {
+      "weight": "1.71 kg",
+      "warranty": "3 years"
+    }
+  }
+]
